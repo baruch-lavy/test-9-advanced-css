@@ -283,7 +283,12 @@ aside {
     border: 1px solid #00dc3c;
     transform: rotateZ(2deg);
   }
-
+  article:nth-child(odd) {
+    border-left: 3px solid #24d75a;
+  }
+  article:nth-child(even) {
+    border-left: 3px solid #e7af20;
+  }
 }
 
 .threat-section {
